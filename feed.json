@@ -10,13 +10,11 @@
     }
   ],
   "latest": {
-    "version": "3.33",
-    "build": 33,
-    "mandatory": false,
+    "version": "3.34",
+    "build": 34,
+    "mandatory": true,
     "notes": [
-      "New news page with pictures",
-      "Download a whole playlist",
-      "Smoother 120 Hz"
+      "Quality of life improvement"
     ],
     "android": {
       "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b33/app-debug.apk",
