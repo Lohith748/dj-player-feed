@@ -10,15 +10,15 @@
     }
   ],
   "latest": {
-    "version": "3.34",
-    "build": 34,
+    "version": "3.35",
+    "build": 35,
     "mandatory": false,
     "notes": [
       "Quality of life improvement"
     ],
     "android": {
-      "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b34/app-debug.apk",
-      "sha256": "F633057B2CBC1830AAD93DAACA913DFBCF911C2AA3C73F50DA3861398A36D67E"
+      "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b35/app-debug.apk",
+      "sha256": "E86867CEFEDAEB1CBF35988D9FE0B4F0A72190440ACAD2EA7F644199C6F0B82E"
     }
   }
 }
