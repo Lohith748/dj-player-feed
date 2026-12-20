@@ -1,8 +1,12 @@
 {
-  "id": "nmxw0ea1p",
-  "date": "2026-12-20",
-  "type": "info",
-  "title": "Working data",
-  "body": "This message came from GitHub",
-  "image": "https://raw.githubusercontent.com/Lohith748/dj-player-feed/main/promo.jpg"
+  "announcements": [
+    {
+      "id": "nmxw0ea1p",
+      "date": "2026-12-20",
+      "type": "info",
+      "title": "Working data",
+      "body": "This message came from GitHub",
+      "image": "https://raw.githubusercontent.com/Lohith748/dj-player-feed/main/promo.jpg"
+    }
+  ]
 }
