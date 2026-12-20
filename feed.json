@@ -12,7 +12,7 @@
   "latest": {
     "version": "3.34",
     "build": 34,
-    "mandatory": true,
+    "mandatory": false,
     "notes": [
       "Quality of life improvement",
     "android": {
