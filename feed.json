@@ -1,21 +1,6 @@
 {
   "announcements": [
     {
-      "id": "n3",
-      "date": "2026-12-22",
-      "type": "warning",
-      "title": "Maintenance tonight",
-      "body": "Downloads may be slow around 10 PM."
-    },
-    {
-      "id": "n2",
-      "date": "2026-12-21",
-      "type": "info",
-      "title": "New feature",
-      "body": "Download a whole playlist with one tap.",
-      "link": "https://www.google.com"
-    },
-    {
       "id": "nmxw0ea1p",
       "date": "2026-12-20",
       "type": "info",
@@ -23,5 +8,19 @@
       "body": "This message came from GitHub",
       "image": "https://raw.githubusercontent.com/Lohith748/dj-player-feed/main/promo.jpg"
     }
-  ]
+  ],
+  "latest": {
+    "version": "3.33",
+    "build": 33,
+    "mandatory": false,
+    "notes": [
+      "New news page with pictures",
+      "Download a whole playlist",
+      "Smoother 120 Hz"
+    ],
+    "android": {
+      "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b33/app-debug.apk",
+      "sha256": "EEEB7F67233F563AFD52FE2F87FA269BFC35422A67AB40CBD44FC3F3F12CB14F"
+    }
+  }
 }
