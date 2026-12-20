@@ -14,7 +14,8 @@
     "build": 34,
     "mandatory": false,
     "notes": [
-      "Quality of life improvement",
+      "Quality of life improvement"
+    ],
     "android": {
       "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b34/app-debug.apk",
       "sha256": "F633057B2CBC1830AAD93DAACA913DFBCF911C2AA3C73F50DA3861398A36D67E"
