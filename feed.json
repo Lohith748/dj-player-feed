@@ -16,15 +16,15 @@
     }
   ],
   "latest": {
-    "version": "3.50",
-    "build": 50,
+    "version": "3.53",
+    "build": 53,
     "mandatory": true,
     "notes": [
-      "Major Update"
+      "UI Updates Fixed\n Minor Bug Improvements \n Screen Tearing fixed \n Battery Saver Glitch Fixed \n Quality of life improvements"
     ],
     "android": {
       "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b38/app-debug.apk",
-      "sha256": "AFF7EBD02B25E3899070568D8815F8074B614BB840CE474FD2A2F1362502F4FB"
+      "sha256": "B8F6A4B27ECE47A1DB3F9BF1512F4A799DEA481261BF28B3DD6545266CA9D132"
     }
   }
 }
