@@ -10,15 +10,15 @@
     }
   ],
   "latest": {
-    "version": "3.37",
-    "build": 37,
+    "version": "3.38",
+    "build": 38,
     "mandatory": true,
     "notes": [
-      "Quality of life improvement"
+      "Major Update"
     ],
     "android": {
       "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b37/app-debug.apk",
-      "sha256": "4D52B135739DD13F1A080B7584A0C7625ED609150EA03F9B4610B67ABC74E6C0"
+      "sha256": "AFF7EBD02B25E3899070568D8815F8074B614BB840CE474FD2A2F1362502F4FB"
     }
   }
 }
