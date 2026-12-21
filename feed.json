@@ -12,7 +12,7 @@
   "latest": {
     "version": "3.36",
     "build": 36,
-    "mandatory": false,
+    "mandatory": true,
     "notes": [
       "Quality of life improvement"
     ],
