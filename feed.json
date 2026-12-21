@@ -1,14 +1,36 @@
 {
+  {
   "announcements": [
     {
-      "id": "nmxw0ea1p",
-      "date": "2026-12-20",
+      "id": "pp-explain-1",
+      "date": "2026-12-21",
       "type": "info",
-      "title": "Working data",
-      "body": "This message came from GitHub",
-      "image": "https://raw.githubusercontent.com/Lohith748/dj-player-feed/main/promo.jpg"
+      "title": "Why Android says this app may be harmful",
+      "body": "When you install DJ Player, Android (Google Play Protect) may show 'Harmful app blocked' or 'App not scanned'. This is a warning about how the app is distributed, not a finding that it steals anything.\n\nWhy it appears:\n1. The app is not on the Play Store. Play Protect warns about apps it has never seen before.\n2. It is signed with a developer test key, not a published store key.\n3. It can install its own updates. That needs the 'install apps' permission, which Google treats as sensitive.\n4. It updates its download engine (yt-dlp) while running. Loading code after install is one of the things Play Protect looks for.\n5. It downloads music from YouTube, runs a background player, and asks for notification and music-file access.\n\nWhat the app does NOT do: your Google password is never seen by the app (sign-in happens on Google's own page), and your music stays on your phone.\n\nTo install: tap 'More details', then 'Install anyway'. Only install from the official link shared by Team MITE. This app is for personal use. Download only music you have the right to keep."
+    },
+    {
+      "id": "perf-1",
+      "date": "2026-12-21",
+      "type": "info",
+      "title": "Known issues: slow starts and failed downloads",
+      "body": "We know about these problems and are working on them.\n\nHOW THE APP WORKS NOW: Songs are no longer streamed. Every song is first saved on your phone (Temp or Smart storage) and then played from that file. This stops mid-song cut-offs, but a song that is not saved yet has to download before it plays.\n\nWHAT YOU MAY NOTICE:\n- A new song takes a few seconds to start. It has to download first. Songs already saved start fast.\n- 'Download failed' or 'YouTube is busy'. YouTube limits how fast an app can request songs and sometimes refuses with 'The page needs to be reloaded'. The app tries again by itself. Queue songs are retried first.\n- Pictures going blank after long use. The app now checks for this, and restarts itself if pictures stay blank. You can also use Settings > Restart app.\n- The app can feel slow while many songs download in the background.\n\nWHAT WE ARE DOING: faster retries for the songs in your queue, first priority for songs you pick yourself, and better tracking in Log so problems can be found. Fixes will arrive as updates here. Please share your Log with Team MITE if something keeps failing."
     }
   ],
+  "latest": {
+    "version": "3.50",
+    "build": 50,
+    "mandatory": true,
+    "notes": [
+      "No more streaming: every song is saved on the phone first and plays from there",
+      "Song and album details show while a song is downloading",
+      "Album pictures fixed. The app restarts itself if pictures stay blank (Settings > Restart app)",
+      "Queue songs download first. Songs you tap or download by hand get top priority",
+      "Green tick now means the song is really downloaded",
+      "Smarter search: your own songs first, song length beside the name, artist below",
+      "Refresh button on Jump back in, with your recent likes first",
+      "Shuffle gives 50 random songs; turning it off brings back your earlier queue",
+      "Clearer download messages instead of long error text"
+    ],
   "latest": {
     "version": "3.50",
     "build": 50,
