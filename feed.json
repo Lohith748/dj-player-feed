@@ -17,15 +17,15 @@
     }
   ],
   "latest": {
-    "version": "3.54",
-    "build": 54,
+    "version": "3.60",
+    "build": 60,
     "mandatory": true,
     "notes": [
       "UI Updates Fixed\n Minor Bug Improvements \n Screen Tearing fixed \n Battery Saver Glitch Fixed \n Quality of life improvements"
     ],
     "android": {
-      "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b40/app-debug.apk",
-      "sha256": "65460662F1EB73F833B2A87111F1F0679F77F0034E4C8CC64FB5E7DFE451AA3C"
+      "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b41/app-debug.apk",
+      "sha256": "E34B5B613D314F930DBA9CB531DD59E1ECC4BAEBE337B7899AD6110E5DF55010"
     }
   }
 }
