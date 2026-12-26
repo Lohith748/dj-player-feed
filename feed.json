@@ -17,8 +17,8 @@
     }
   ],
   "latest": {
-    "version": "3.60",
-    "build": 60,
+    "version": "3.61",
+    "build": 61,
     "mandatory": true,
     "notes": [
       "UI Updates Fixed\n Minor Bug Improvements \n Screen Tearing fixed \n Battery Saver Glitch Fixed \n Quality of life improvements"
