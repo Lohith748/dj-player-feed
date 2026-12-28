@@ -5,27 +5,7 @@
       "date": "2026-12-21",
       "type": "info",
       "title": "Why Android says this app may be harmful",
-      "body": "When you install DJ Player, Android (Google Play Protect) may show 'Harmful app blocked' or 'App not scanned'. This is a warning about how the app is distributed, not a finding that it steals anything.\n\nWhy it appears:\n1. The app is not on the Play Store. Play Protect warns about apps it has never seen before.\n2. It is signed with a developer test key, not a published store key.\n3. It can install its own updates. That needs the 'install apps' permission, which Google treats as sensitive.\n4. It updates its download engine (yt-dlp) while running. Loading code after install is one of the things Play Protect looks for.\n5. It downloads music from YouTube, runs a background player, and asks for notification and music-file access.\n\nWhat the app does NOT do: your Google password is never seen by the app (sign-in happens on Google's own page), and your music stays on your phone.\n\nTo install: tap 'More details', then 'Install anyway'. Only install from the official link shared by Team MITE. This app is for personal use. Download only music you have the right to keep.  ನೀವು DJ Player ಅನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವಾಗ, Android (Google Play Protect) ನಲ್ಲಿ **'ಹಾನಿಕಾರಕ ಅಪ್ಲಿಕೇಶನ್ ನಿರ್ಬಂಧಿಸಲಾಗಿದೆ (Harmful app blocked)'** ಅಥವಾ **'ಅಪ್ಲಿಕೇಶನ್ ಸ್ಕ್ಯಾನ್ ಮಾಡಲಾಗಿಲ್ಲ (App not scanned)'** ಎಂಬ ಎಚ್ಚರಿಕೆ ಕಾಣಿಸಿಕೊಳ್ಳಬಹುದು. ಇದು ಅಪ್ಲಿಕೇಶನ್ ವಿತರಿಸುವ ವಿಧಾನದ ಬಗ್ಗೆ ಇರುವ ಎಚ್ಚರಿಕೆಯಾಗಿದೆ. ಅಪ್ಲಿಕೇಶನ್ ನಿಮ್ಮ ಯಾವುದೇ ಮಾಹಿತಿಯನ್ನು ಕದಿಯುತ್ತದೆ ಎಂಬುದಕ್ಕೆ ಇದೊಂದು ಸಾಕ್ಷಿಯಲ್ಲ.
-
-**ಈ ಎಚ್ಚರಿಕೆ ಏಕೆ ಕಾಣಿಸಿಕೊಳ್ಳುತ್ತದೆ?**
-
-1. ಈ ಅಪ್ಲಿಕೇಶನ್ Play Store ನಲ್ಲಿ ಲಭ್ಯವಿಲ್ಲ. Play Protect ಗೆ ಈ ಹಿಂದೆ ಪರಿಚಯವಿಲ್ಲದ ಅಪ್ಲಿಕೇಶನ್‌ಗಳ ಬಗ್ಗೆ ಅದು ಎಚ್ಚರಿಕೆ ನೀಡುತ್ತದೆ.
-2. ಈ ಅಪ್ಲಿಕೇಶನ್ ಅಧಿಕೃತ ಸ್ಟೋರ್‌ನ ಕೀ ಬದಲಿಗೆ ಡೆವಲಪರ್ ಟೆಸ್ಟಿಂಗ್ ಕೀ ಬಳಸಿ ಸಹಿ ಮಾಡಲಾಗಿದೆ.
-3. ಈ ಅಪ್ಲಿಕೇಶನ್ ತನ್ನದೇ ಆದ ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿಕೊಳ್ಳಬಹುದು. ಇದಕ್ಕಾಗಿ 'ಅಪ್ಲಿಕೇಶನ್‌ಗಳನ್ನು ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ಅನುಮತಿ (Install apps permission)' ಅಗತ್ಯವಿರುತ್ತದೆ. Google ಇದನ್ನು ಸೂಕ್ಷ್ಮ ಅನುಮತಿಯೆಂದು ಪರಿಗಣಿಸುತ್ತದೆ.
-4. ಅಪ್ಲಿಕೇಶನ್ ಚಾಲನೆಯಲ್ಲಿರುವಾಗ ತನ್ನ ಡೌನ್‌ಲೋಡ್ ಎಂಜಿನ್ (yt-dlp) ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡುತ್ತದೆ. ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿದ ನಂತರ ಕೋಡ್ ಲೋಡ್ ಮಾಡುವುದು Play Protect ಪರಿಶೀಲಿಸುವ ಅಂಶಗಳಲ್ಲಿ ಒಂದಾಗಿದೆ.
-5. ಇದು YouTube ನಿಂದ ಸಂಗೀತವನ್ನು ಡೌನ್‌ಲೋಡ್ ಮಾಡುತ್ತದೆ, ಬ್ಯಾಕ್‌ಗ್ರೌಂಡ್‌ನಲ್ಲಿ ಮ್ಯೂಸಿಕ್ ಪ್ಲೇಯರ್ ಅನ್ನು ರನ್ ಮಾಡುತ್ತದೆ ಮತ್ತು ನೋಟಿಫಿಕೇಶನ್ ಹಾಗೂ ಸಂಗೀತ ಫೈಲ್‌ಗಳನ್ನು ಪ್ರವೇಶಿಸಲು ಅನುಮತಿಗಳನ್ನು ಕೇಳುತ್ತದೆ.
-
-**ಈ ಅಪ್ಲಿಕೇಶನ್ ಏನು ಮಾಡುವುದಿಲ್ಲ?**
-
-ನಿಮ್ಮ Google ಪಾಸ್‌ವರ್ಡ್ ಅನ್ನು ಅಪ್ಲಿಕೇಶನ್ ಎಂದಿಗೂ ನೋಡುವುದಿಲ್ಲ (ಸೈನ್-ಇನ್ ಪ್ರಕ್ರಿಯೆಯು Google ನ ಅಧಿಕೃತ ಪುಟದಲ್ಲಿಯೇ ನಡೆಯುತ್ತದೆ). ನಿಮ್ಮ ಸಂಗೀತ ಫೈಲ್‌ಗಳು ನಿಮ್ಮ ಫೋನ್‌ನಲ್ಲಿಯೇ ಇರುತ್ತವೆ.
-
-**ಅಪ್ಲಿಕೇಶನ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡುವ ವಿಧಾನ:**
-
-'More details' ಮೇಲೆ ಟ್ಯಾಪ್ ಮಾಡಿ, ನಂತರ 'Install anyway' ಆಯ್ಕೆಮಾಡಿ.
-
-Team MITE ಹಂಚಿಕೊಂಡಿರುವ ಅಧಿಕೃತ ಲಿಂಕ್‌ನಿಂದ ಮಾತ್ರ ಅಪ್ಲಿಕೇಶನ್ ಇನ್‌ಸ್ಟಾಲ್ ಮಾಡಿ.
-
-ಈ ಅಪ್ಲಿಕೇಶನ್ ವೈಯಕ್ತಿಕ ಬಳಕೆಗಾಗಿ ಮಾತ್ರ. ನಿಮ್ಮ ಬಳಿ ಉಳಿಸಿಕೊಳ್ಳುವ ಹಕ್ಕು ಇರುವ ಸಂಗೀತವನ್ನಷ್ಟೇ ಡೌನ್‌ಲೋಡ್ ಮಾಡಿ.",
+      "body": "When you install DJ Player, Android (Google Play Protect) may show 'Harmful app blocked' or 'App not scanned'. This is a warning about how the app is distributed, not a finding that it steals anything.\n\nWhy it appears:\n1. The app is not on the Play Store. Play Protect warns about apps it has never seen before.\n2. It is signed with a developer test key, not a published store key.\n3. It can install its own updates. That needs the 'install apps' permission, which Google treats as sensitive.\n4. It updates its download engine (yt-dlp) while running. Loading code after install is one of the things Play Protect looks for.\n5. It downloads music from YouTube, runs a background player, and asks for notification and music-file access.\n\nWhat the app does NOT do: your Google password is never seen by the app (sign-in happens on Google's own page), and your music stays on your phone.\n\nTo install: tap 'More details', then 'Install anyway'. Only install from the official link shared by Team MITE. This app is for personal use. Download only music you have the right to keep.",
       "image": "https://raw.githubusercontent.com/Lohith748/dj-player-feed/main/image.jpg"
     },
     {
