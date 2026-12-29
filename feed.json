@@ -70,7 +70,7 @@
     "build": 69,
     "mandatory": true,
     "notes": [
-      "UI Updates Fixed\n Minor Bug Improvements \n Screen Tearing fixed \n Battery Saver Glitch Fixed \n Quality of life improvements"
+      "UI Updates Fixed\n Major Improvements \n App Has a New Look \n Major Files and Errors fixed \n Quality of life improvements"
     ],
     "android": {
       "url": "https://github.com/Lohith748/dj-player-feed/releases/download/b42/app-debug.apk",
